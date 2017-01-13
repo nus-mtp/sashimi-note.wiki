@@ -1,6 +1,6 @@
 # **Week 1:**
-  
-@<user>
-  
+
+## @team_member
+
 * Commit...
 * Resolved...
