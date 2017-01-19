@@ -1,1 +1,1 @@
-Team Sashimi
+Sashimi
