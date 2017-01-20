@@ -1,21 +1,11 @@
 # **Week 1:**
 
-## [@amos](https://github.com/amoshydra)
+## [@amos](https://github.com/amoshydra) [@jiaying](https://github.com/jiayingy) [@daphne](https://github.com/tharain) [@jiaxuan](https://github.com/chuajiaxuan) [@jiehao](https://github.com/tayjiehao)
 
 * \<Insert work done here\>....
 
-## [@jiaying](https://github.com/jiayingy)
+# **Week 2:**
 
-* \<Insert work done here\>....
-
-## [@daphne](https://github.com/tharain)
-
-* \<Insert work done here\>....
-
-## [@jiaxuan](https://github.com/chuajiaxuan)
-
-* \<Insert work done here\>....
-
-## [@jiehao](https://github.com/tayjiehao)
+## [@amos](https://github.com/amoshydra) [@jiaying](https://github.com/jiayingy) [@daphne](https://github.com/tharain) [@jiaxuan](https://github.com/chuajiaxuan) [@jiehao](https://github.com/tayjiehao)
 
 * \<Insert work done here\>....
