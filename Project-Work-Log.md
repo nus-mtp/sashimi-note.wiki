@@ -33,3 +33,5 @@
 
 * Conduct interview session with 1 lecturer from SOC.
 * Conduct interview session with `x` students.
+* Adding functional requirements into GitHub Issues
+* Adding Milestones
