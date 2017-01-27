@@ -8,6 +8,7 @@ In your terminal type:
 
 ## Requirements
 This development environment is tested and should be working on:
+
 1. NodeJs v6.9.4
 2. Windows 10 & Mac OS
 
