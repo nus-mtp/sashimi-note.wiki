@@ -32,6 +32,21 @@
 [@amos](https://github.com/amoshydra) [@jiaying](https://github.com/jiayingy) [@daphne](https://github.com/tharain) [@jiaxuan](https://github.com/chuajiaxuan) [@jiehao](https://github.com/tayjiehao)
 
 * Conduct interview session with 1 lecturer from SOC.
-* Conduct interview session with `x` students.
-* Adding functional requirements into GitHub Issues
-* Adding Milestones
+* Add functional requirements as GitHub [Issues](https://github.com/nus-mtp/lecture-note-2.0/labels/us%3A)
+* Establish [milestones](https://github.com/nus-mtp/lecture-note-2.0/milestones)
+* Set up development environment and tools
+
+<img src="http://i.imgur.com/71jrAGH.png" width="150">
+# **Week 4:** Design
+
+[@amos](https://github.com/amoshydra) [@jiehao](https://github.com/tayjiehao)
+* Architecture diagram
+
+[@jiaying](https://github.com/jiayingy) [@jiaxuan](https://github.com/chuajiaxuan)
+* Screen flow diagrams
+
+[@amos](https://github.com/amoshydra) [@daphne](https://github.com/tharain)
+* Entity relationship diagram
+
+[@amos](https://github.com/amoshydra) [@jiaying](https://github.com/jiayingy) [@daphne](https://github.com/tharain) [@jiaxuan](https://github.com/chuajiaxuan) [@jiehao](https://github.com/tayjiehao)
+* Evaluate architecture diagram, screen flow diagrams and ER-diagram internally
