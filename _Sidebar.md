@@ -1,8 +1,5 @@
-
-
 📄 Table of content
----
-0. [Home](https://github.com/nus-mtp/lecture-note-2.0/wiki)  
+
 1. [Introduction](https://github.com/nus-mtp/lecture-note-2.0/wiki/1.-Introduction)  
 2. [Project Work Log](https://github.com/nus-mtp/lecture-note-2.0/wiki/2.-Project-Work-Log)
 3. [Software Requirements](https://github.com/nus-mtp/lecture-note-2.0/wiki/3.-Software-Requirements)
