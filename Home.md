@@ -7,15 +7,16 @@ To provide a **flexible** and **extensible** document viewing and editing platfo
 [Read more](https://github.com/nus-mtp/lecture-note-2.0/wiki/1.-Introduction)
 
 
-<img src="http://i.imgur.com/71jrAGH.png" width="150">
-# Meet the team **Sashimi**
-## Members:
-1. [Amos Wong Wen Jet](https://github.com/amoshydra)
-1. [Chua Jia Xuan](https://github.com/chuajiaxuan)
-1. [Lek Jia Ying](https://github.com/jiayingy)
-1. [Tay Jie Hao](https://github.com/tayjiehao)
-1. [Won Jun Ru Daphne](https://github.com/tharain)
+<img height="60">
+# Meet **Sashimi** 🐟  
+**Members:**
 
-## Meetings:
+* [Amos Wong Wen Jet](https://github.com/amoshydra)
+* [Chua Jia Xuan](https://github.com/chuajiaxuan)
+* [Lek Jia Ying](https://github.com/jiayingy)
+* [Tay Jie Hao](https://github.com/tayjiehao)
+* [Won Jun Ru Daphne](https://github.com/tharain)
+
+**Meetings:**
 - Tuesday: 10:00 to 15:00
 - Thursday: 13:00 to 18:00
