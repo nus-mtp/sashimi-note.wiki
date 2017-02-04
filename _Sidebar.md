@@ -22,11 +22,11 @@
 <a href="./3.1-Non-functional-Requirements">
   3.1 Non-functional
 </a> <br>
-<a href="./3.2-Non-functional-Requirements">
+<a href="./3.2-Functional-Requirements">
   3.2 Functional
 </a> <br> <br>
 
-<a href="./4.-Design">
+<a href="./4.1-Architecture-Diagram">
   <li>
     <strong>Design</strong>
   </li>
