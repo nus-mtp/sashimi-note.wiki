@@ -4,7 +4,7 @@ Lecturer in the university (*especially in computing, science, mathematics*) oft
 
 ### Our goal:
 To provide a **flexible** and **extensible** document viewing and editing platform that can be used in class (during lecture) and out of class (revision) to allow lecturers to provide a more effective and comfortable learning experience to students, so that students can learn more effectively.
-[Read more](https://github.com/nus-mtp/lecture-note-2.0/wiki/Introduction-to-Lecture-Note-2.0)
+[Read more](https://github.com/nus-mtp/lecture-note-2.0/wiki/1.-Introduction)
 
 
 <img src="http://i.imgur.com/71jrAGH.png" width="150">
