@@ -1,4 +1,4 @@
-# Project: **Lecture Note 2.0**
+## Project: **Lecture Note 2.0**
 Lecturers in the university (*especially in computing, science, mathematics*) often use only PowerPoint presentation format as a lecture note to delivery message to the students. The same printable PowerPoint slides are often provided to the students in a PDF format. This causes several problems. In most cases, all interactive material (*such as video, animation, things that the lecturer has said*) are removed or disabled in this format (*pdf*). Printed PowerPoint may not be the best way to represent information. It waste space and may not have an effective organisation of information.
 
 
@@ -8,7 +8,7 @@ To provide a **flexible** and **extensible** document viewing and editing platfo
 
 
 <img height="60">
-# Meet **Sashimi** 🐟  
+## Meet **Sashimi** 🐟  
 **Members:**
 
 * [Amos Wong Wen Jet](https://github.com/amoshydra)
