@@ -286,10 +286,10 @@
                     </g>
                 </g>
             </g>
-            <g id="pdf-mode" transform="translate(507.000000, 11.000000)">
+            <g id="pages-mode" transform="translate(507.000000, 11.000000)">
                 <use id="Rectangle-10" stroke="#000000" mask="url(#mask-8)" stroke-width="4" fill="#D8D8D8" xlink:href="#path-7"></use>
-                <text id="Student-(PDF-Mode)" font-family="AvenirNext-Regular, Avenir Next" font-size="33" font-weight="normal" fill="#000000">
-                    <tspan x="31" y="40">Student (PDF Mode)</tspan>
+                <text id="Student-(Pages-Mode)" font-family="AvenirNext-Regular, Avenir Next" font-size="33" font-weight="normal" fill="#000000">
+                    <tspan x="31" y="40">Student (Pages Mode)</tspan>
                 </text>
                 <g id="ic_add_black_24px" transform="translate(374.649699, 29.777116) rotate(45.000000) translate(-374.649699, -29.777116) translate(358.649699, 13.777116)">
                     <g id="Group" transform="translate(-0.000000, 0.000000)">
