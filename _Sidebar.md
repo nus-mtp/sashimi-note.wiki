@@ -24,6 +24,9 @@
   <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/3.2-Non-functional-Requirements">
     3.2 Non functional Requirements
   </a><br>
+  <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/3.3-Abuser-Stories">
+    3.3 Abuser Stories
+  </a><br>
   <br>
   <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/4.-Design">
     <li>
