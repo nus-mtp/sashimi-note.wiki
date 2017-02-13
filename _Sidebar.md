@@ -54,5 +54,8 @@
   <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/5.2-Resources">
     5.2 Resources
   </a><br>
+  <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/5.3-Testing-tools">
+    5.3 Testing tools
+  </a><br>
   <br>
 </ol>
