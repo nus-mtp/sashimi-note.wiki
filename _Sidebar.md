@@ -27,6 +27,9 @@
   <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/3.3-Abuser-Stories">
     3.3 Abuser Stories
   </a><br>
+  <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/3.4-Glossary">
+    3.4 Glossary
+  </a><br>
   <br>
   <a href="https://github.com/nus-mtp/lecture-note-2.0/wiki/4.-Design">
     <li>
