@@ -22,5 +22,5 @@ mixed content warning. man in the middle attack
 
 
 ## Problem
-- \\ tag for katex is not working in $$  tag $$
+- \\\\ tag for katex is not working in $$  tag $$
 - xss should whitelist `<summary>` tag so that it can be used together with `<detail>` tag
