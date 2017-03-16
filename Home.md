@@ -8,6 +8,7 @@ To provide a **flexible** and **extensible** document viewing and editing platfo
 
 
 <img height="60">
+
 ## Meet **Sashimi** 🐟  
 **Members:**
 
