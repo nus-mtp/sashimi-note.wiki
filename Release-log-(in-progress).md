@@ -1,21 +1,14 @@
-# For v0.1.4
-
-## Diagram Renderer
-- Added support for drawing UML diagrams through textual representation #22
-- Draw sequence diagrams using JS-Sequence-Diagrams
-- Draw flowcharts using flowchart.js
-- Draw diagrams using graphviz
-- Draw diagrams using mermaid (mermaid can draw Gant diagrams)
+# For v0.1.5
 
 ## Database
-### Removed:
-- accidentally added debug statement
-- '.md' for file name
+### Feature Add:
+1. Adding of default features.md text on first creation
+2. Able to add multiple items to sqlArray at one creation
+3. Test cases
 
-### Fix:
-- resolve folder Path
-- done() to follow asynchronous test
-- loading of file that replace '\\"' to '"'
+### Bugs Fixed:
+1. updating current folder path at rename folder
+2. renaming of function to correct purpose and cascade remove use of it
 
-### New Function:
-- copyFile (fileId) to current folder
+## User Interface
+- Implement scroll sync for viewer and editor #393
