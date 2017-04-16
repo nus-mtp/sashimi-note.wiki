@@ -61,13 +61,28 @@
     5.3 Testing tools
   </a><br>
   <br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.-Misc">
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.-Evaluation-Report">
+    <li>
+      <strong>Evaluation Report<strong>
+    </li>
+  </a>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1-Usability-Evaluation">
+    6.1 Usability Evaluation
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2-Performance-Evaluation">
+    6.2 Performance Evaluation
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.3-Security-Evaluation">
+    6.3 Security Evaluation
+  </a><br>
+  <br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/7.-Misc">
     <li>
       <strong>Misc<strong>
     </li>
   </a>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1-Dog-Fooding-Process">
-    6.1 Dog Fooding Process
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/7.1-Dog-Fooding-Process">
+    7.1 Dog Fooding Process
   </a><br>
   <br>
 </ol>
