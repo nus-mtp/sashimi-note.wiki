@@ -52,6 +52,7 @@ function categoriseIssues(issues) {
         // 1. Find the longest labels
         let longestLabel = '';
         let isRemoved = false;
+        let isSecurity = false;
         issue.labels.forEach((label) => {
             if (label.name.length > longestLabel.length) {
                 longestLabel = label.name;
@@ -59,8 +60,12 @@ function categoriseIssues(issues) {
             if (label.name === 'us:X-Removed') {
                 isRemoved = true;
             }
+            if (label.name === 'us:17.Security') {
+                isSecurity = true;
+            }
         });
         if (isRemoved) return; // skip removed issue
+        if (isSecurity) longestLabel = 'us:17.Security';
 
         // 2. Parse the label
         // 2.1 Remove pre-string
