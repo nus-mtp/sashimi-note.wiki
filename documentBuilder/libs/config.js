@@ -9,7 +9,7 @@ const config = {
         fr: '3.1-Functional-Requirements.md',
         nfr: '3.2-Non-functional-Requirements.md',
     },
-    wikiPath: '../sashimi-note.wiki/',
+    wikiPath: '../',
     labelSplitter: '.'
 }
 
