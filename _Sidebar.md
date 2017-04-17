@@ -24,15 +24,6 @@
       <strong>Project Work Log<strong>
     </li>
   </a>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2.1-TAP-Participant-001">
-    2.1 TAP Participant 001
-  </a><br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2.2-TAP-Participant-002">
-    2.2 TAP Participant 002
-  </a><br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2.3-TAP-Participant-003">
-    2.3 TAP Participant 003
-  </a><br>
   <br>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/3.-Software-Requirements">
     <li>
