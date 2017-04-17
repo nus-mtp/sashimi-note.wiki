@@ -6,18 +6,6 @@
       <strong>Introduction<strong>
     </li>
   </a>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.1-Heuristic-Evaluation-v0.1.3">
-    1.1 Heuristic Evaluation v0.1.3
-  </a><br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.2-Think-Aloud-Protocol">
-    1.2 Think Aloud Protocol
-  </a><br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.3-System-Usability-Testing">
-    1.3 System Usability Testing
-  </a><br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.4-Quick-and-dirty">
-    1.4 Quick and dirty
-  </a><br>
   <br>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/2.-Project-Work-Log">
     <li>
@@ -43,9 +31,9 @@
     3.4 Glossary
   </a><br>
   <br>
-  <a href="https://github.com/nus-mtp/sashimi-note/wiki/5.4.-Production">
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/4.-Design">
     <li>
-      <strong>Production<strong>
+      <strong>Design<strong>
     </li>
   </a>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/4.1-Architecture-Diagram">
@@ -71,6 +59,9 @@
   </a><br>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/5.3-Testing-tools">
     5.3 Testing tools
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/5.4-API-Documents">
+    5.4 API Documents
   </a><br>
   <br>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.-Evaluation-Report">
