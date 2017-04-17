@@ -2,7 +2,7 @@ const fsp = require('fs-promise');
 const config = require('./config');
 const util = require('util');
 
-const markdownFilenamePattern = /(\d\.\d?) (.*)\.md/;
+const markdownFilenamePattern = /^(\d\.\d?) (.*)\.md/;
 
 let sidebar = function() {
     const folderToCheck = config.wikiPath;
