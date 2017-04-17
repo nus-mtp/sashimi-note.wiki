@@ -6,12 +6,33 @@
       <strong>Introduction<strong>
     </li>
   </a>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.1-Heuristic-Evaluation-v0.1.3">
+    1.1 Heuristic Evaluation v0.1.3
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.2-Think-Aloud-Protocol">
+    1.2 Think Aloud Protocol
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.3-System-Usability-Testing">
+    1.3 System Usability Testing
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.1.4-Quick-and-dirty">
+    1.4 Quick and dirty
+  </a><br>
   <br>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/2.-Project-Work-Log">
     <li>
       <strong>Project Work Log<strong>
     </li>
   </a>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2.1-TAP-Participant-001">
+    2.1 TAP Participant 001
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2.2-TAP-Participant-002">
+    2.2 TAP Participant 002
+  </a><br>
+  <a href="https://github.com/nus-mtp/sashimi-note/wiki/6.2.3-TAP-Participant-003">
+    2.3 TAP Participant 003
+  </a><br>
   <br>
   <a href="https://github.com/nus-mtp/sashimi-note/wiki/3.-Software-Requirements">
     <li>
