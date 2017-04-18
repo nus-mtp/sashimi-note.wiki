@@ -2,7 +2,7 @@
 
 <kbd>
 
-[![](https://i.ytimg.com/vi_webp/lKZyfdwkEtg/maxresdefault.webp)](https://www.youtube.com/watch?v=lKZyfdwkEtg)
+[![](https://i.ytimg.com/vi_webp/O3wBi7Hid7k/maxresdefault.webp)](https://www.youtube.com/watch?v=O3wBi7Hid7k)
 </kbd>
 
 <br><br>
